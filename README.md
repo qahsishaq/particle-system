@@ -1,5 +1,5 @@
 # Particle System
-How does one draw fire, water, or fluids that have a dynamic shape using a computer? A particle system solves this problem by creating independent objects that produce the aggregate effect we want – fire or water. A particle system can be applied in many different ways.
+How does one draw fire, water, or fluids that have a dynamic shape using a computer? A particle system solves this problem by creating independent objects that produce the aggregate effect we want – like fire or water. A particle system can be applied in many different ways.
 
 At a code level, building these systems is surprisingly straightforward. Programmers use a 'blueprint' (known as a class) to create each particle, giving it simple properties like position, speed, and acceleration using vectors. By using basic maths to update these properties—essentially telling the particle where to move next based on its current speed — thousands of independent dots can be coordinated to simulate fluid, organic motion.
 
